@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "ZXPX 播放守护",
+  "version": "2.7.0",
+  "description": "阻止 zxpx.mr.mct.gov.cn 培训平台在窗口失焦、鼠标移出、长时间无操作时自动暂停播放。",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://zxpx.mr.mct.gov.cn/*",
+        "https://zxpx.mct.gov.cn/*",
+        "https://zxpxapi.mr.mct.gov.cn/*"
+      ],
+      "js": [
+        "guard.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# Build artifacts
+dist/
+build/
+*.zip
+*.crx
+*.pem
+
+# Node (if you add tooling later)
+node_modules/
+package-lock.json
